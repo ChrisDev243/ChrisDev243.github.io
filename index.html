@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Christian Selentu | Développeur mobile et web</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="loader" id="loader" aria-hidden="true"><b>Christian <em>Selentu</em></b><i></i></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<div class="bg" id="bg" aria-hidden="true">
+  <div class="glow g1"><i></i></div>
+  <div class="glow g2"><i></i></div>
+</div>
+<canvas id="particles" aria-hidden="true"></canvas>
+<div class="ripples" id="ripples" aria-hidden="true"></div>
+
+<div class="wrap">
+  <header>
+    <button type="button" class="logo" data-target="accueil" aria-label="Retour à l'accueil"><i></i>Christian Selentu</button>
+    <nav class="menu" id="menu" aria-label="Navigation principale">
+      <span class="pill" id="pill"></span>
+      <button type="button" data-target="apropos">À propos de moi</button>
+      <button type="button" data-target="projets">Projets</button>
+      <button type="button" data-target="contact">Contact</button>
+    </nav>
+    <div></div>
+  </header>
+
+  <main id="accueil" class="view">
+    <section>
+      <span class="badge"><i></i>The  best will come.</span>
+      <h1><em class="word">Développeur</em> <span class="type" data-text="mobile et web.">mobile et web.</span></h1>
+      <p class="lead">Je conçois des applications mobiles et des sites web clairs, fiables et soignés, du prototype à la mise en ligne.</p>
+      <div class="cta">
+        <button type="button" class="btn primary" data-target="projets">Voir mes projets
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+        <button type="button" class="btn glass" data-target="contact">Me contacter</button>
+      </div>
+    </section>
+
+    <section aria-label="Photo de présentation">
+      <div class="frame">
+        <div class="card">
+          <svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <circle cx="50" cy="38" r="17" fill="#2F342C"/>
+            <path d="M18 110C20 78 34 66 50 66C66 66 80 78 82 110Z" fill="#2F342C"/>
+          </svg>
+          <div class="hint">Votre photo ici</div>
+          <!-- Ajoutez votre photo dans le même dossier, nommée photo.jpg -->
+          <img src="E:\MES PROJETS\MY PORTFOLIO\chris.jpeg" alt="Photo de Christian Selentu" onerror="this.remove()">
+        </div>
+        <span class="num">OFF</span>
+        <span class="chip a"><i></i>Mobile</span>
+        <span class="chip b"><i></i>Web</span>
+      </div>
+    </section>
+  </main>
+
+  <main id="apropos" class="view about" hidden>
+    <article>
+      <span class="eyebrow"><b>02</b>À propos</span>
+      <h1>À propos <em>de moi</em></h1>
+      <p class="intro">Je suis <strong>Christian Selentu</strong>, jeune informaticien passionné par les technologies numériques, la programmation et l'innovation.</p>
+      <p class="txt">Actuellement étudiant en troisième année de Licence en Informatique (L3), je développe progressivement mes compétences dans la conception de solutions informatiques, le développement web, la programmation et la gestion des bases de données.</p>
+      <p class="txt">Curieux, déterminé et animé par une forte volonté d'apprendre, je considère chaque projet comme une occasion de relever de nouveaux défis, d'améliorer mes compétences et de transformer des idées en solutions concrètes.</p>
+      <div class="glass goal">
+        <small>Mon objectif</small>
+        <p>Mon objectif est de devenir un ingénieur informaticien compétent, capable de concevoir des logiciels innovants, de résoudre des problèmes complexes et de contribuer à la transformation numérique.</p>
+      </div>
+      <div class="glass quote">
+        <small>Ma philosophie</small>
+        <p>Apprendre continuellement, innover intelligemment et construire des solutions qui ont un impact réel.</p>
+      </div>
+    </article>
+    <aside class="side" aria-label="Photo et informations">
+      <div class="frame">
+        <div class="card">
+          <svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <circle cx="50" cy="38" r="17" fill="#2F342C"/>
+            <path d="M18 110C20 78 34 66 50 66C66 66 80 78 82 110Z" fill="#2F342C"/>
+          </svg>
+          <div class="hint">Votre photo ici</div>
+          <img src="E:\MES PROJETS\MY PORTFOLIO\off.png" alt="Photo de Christian Selentu" onerror="this.remove()">
+        </div>
+      </div>
+      <dl class="glass facts">
+        <div><dt>Statut</dt><dd>Étudiant en L3 Informatique</dd></div>
+        <div><dt>Établissement</dt><dd>Institut supérieur de statistique de Kinshasa</dd></div>
+        <div><dt>Domaines</dt><dd>Développement web et mobile, programmation, bases de données</dd></div>
+      </dl>
+    </aside>
+    <section class="skills" aria-labelledby="sk">
+      <span class="eyebrow">Compétences</span>
+      <h2 id="sk">Ce que je <em>maîtrise</em></h2>
+      <div class="sgrid">
+      <div class="glass scard"><small>Web</small><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span></div></div>
+      <div class="glass scard"><small>Mobile</small><div class="chips"><span>Flutter</span><span>Dart</span><span>Python</span></div></div>
+      <div class="glass scard"><small>Bases de données</small><div class="chips"><span>SQL</span><span>MySQL</span><span>MariaDB</span></div></div>
+      <div class="glass scard"><small>Outils</small><div class="chips"><span>Git et GitHub</span><span>VS Code</span></div></div>
+      </div>
+    </section>
+  </main>
+
+  <main id="projets" class="view projects" hidden>
+    <span class="eyebrow"><em style="font-family:Georgia,serif;font-size:22px;text-transform:none;letter-spacing:0">03</em> Projets</span>
+    <h1>Mes <em>projets</em></h1>
+    <p class="lead2">Une sélection de mes réalisations, qui montrent ce que j'apprends et ce que je construis.</p>
+    <div class="pgrid">
+      <article class="glass pcard"><span class="n">01</span><h2>Quiz Master</h2><p>Application de quiz pour apprendre en s'amusant : des questions, des réponses et un score pour mesurer sa progression.</p><a class="pbtn" href="#" data-link="" data-name="Quiz Master">Bientôt en ligne</a></article>
+      <article class="glass pcard"><span class="n">02</span><h2>Pharmacie Lobiko</h2><p>Solution de gestion pour une pharmacie : suivi des médicaments, du stock et des ventes.</p><a class="pbtn" href="#" data-link="" data-name="Pharmacie Lobiko">Bientôt en ligne</a></article>
+      <article class="glass pcard"><span class="n">03</span><h2>Chris Pharma</h2><p>Projet autour de la pharmacie, pensé pour faciliter la gestion des produits et le service aux clients.</p><a class="pbtn" href="#" data-link="" data-name="Chris Pharma">Bientôt en ligne</a></article>
+      <article class="glass pcard"><span class="n">04</span><h2>Gestion locative</h2><p>Application de gestion de biens en location : suivi des logements, des locataires et des loyers.</p><a class="pbtn" href="#" data-link="" data-name="Gestion locative">Bientôt en ligne</a></article>
+      <article class="glass pcard"><span class="n">05</span><h2>Inscription en ligne : ISS/Kin</h2><p>Informatisation de l'inscription en ligne, cas de l'Institut supérieur de statistique de Kinshasa.</p><a class="pbtn" href="#" data-link="" data-name="Inscription en ligne ISS/Kin">Bientôt en ligne</a></article>
+      <article class="glass pcard"><span class="n">05</span><h2>MatchMind</h2><p>Une Application dediée pour aux joueuers d'efootball mobile, elle consiste a analyser les statistiques de l'équipe et des joueuers, j'ai également integré une IA pour repondre aux besoins.</p><a class="pbtn" href="#" data-link="" data-name="MatchMind">Bientôt en ligne</a></article>
+    </div>
+  </main>
+
+  <main id="contact" class="view contact" hidden>
+    <span class="eyebrow"><em style="font-family:Georgia,serif;font-size:22px;text-transform:none;letter-spacing:0">04</em> Contact</span>
+    <h1>Parlons de <em>votre projet</em></h1>
+    <p class="lead2">Un projet, une idée, une collaboration ? Écrivez-moi, je réponds avec plaisir.</p>
+    <div class="cgrid">
+      <a class="glass ccard main" href="https://wa.me/243815673946" target="_blank" rel="noopener"><small>WhatsApp</small><b>Viens sur WhatsApp</b><span>Discuter sur WhatsApp →</span></a>
+      <a class="glass ccard" href="mailto:christianselentu@gmail.com"><small>E-mail</small><b>Laissez moi un message</b><span>M'écrire →</span></a>
+      <a class="glass ccard wide" href="https://github.com/ChrisDev243" target="_blank" rel="noopener"><small>GitHub</small><b>Visitez mon compte GitHub</b><span>Voir mon profil →</span></a>
+    </div>
+  </main>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"><i></i><span id="toastText"></span></div>
+
+<script>
+(function(){
+  var bg = document.getElementById('bg');
+  var ripples = document.getElementById('ripples');
+  var menu = document.getElementById('menu');
+  var pill = document.getElementById('pill');
+  var toast = document.getElementById('toast');
+  var toastText = document.getElementById('toastText');
+  var buttons = menu.querySelectorAll('button');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var toastTimer = null;
+
+  /* Où va la lueur verte pour chaque bouton */
+  var spots = {
+    accueil: {g1:['90%','18%'], g2:['14%','92%']},
+    apropos: {g1:['10%','34%'], g2:['92%','86%']},
+    projets: {g1:['18%','80%'], g2:['86%','10%']},
+    contact: {g1:['56%','88%'], g2:['8%','20%']}
+  };
+  var names = {apropos:'À propos de moi', projets:'Projets', contact:'Contact'};
+
+  function movePill(btn){
+    pill.style.width = btn.offsetWidth + 'px';
+    pill.style.transform = 'translateX(' + btn.offsetLeft + 'px)';
+    if(menu.scrollWidth > menu.clientWidth){
+      menu.scrollTo({left: btn.offsetLeft - (menu.clientWidth - btn.offsetWidth)/2, behavior: reduce ? 'auto' : 'smooth'});
+    }
+  }
+  function setActive(name){
+    var active = null;
+    buttons.forEach(function(b){
+      var on = b.getAttribute('data-target') === name;
+      if(on){ b.setAttribute('aria-current','true'); active = b; }
+      else { b.removeAttribute('aria-current'); }
+    });
+    if(active){ movePill(active); pill.style.opacity = 1; } else { pill.style.opacity = 0; }
+    var s = spots[name]; if(!s) return;
+    bg.style.setProperty('--g1x', s.g1[0]); bg.style.setProperty('--g1y', s.g1[1]);
+    bg.style.setProperty('--g2x', s.g2[0]); bg.style.setProperty('--g2y', s.g2[1]);
+  }
+
+  /* Effet d'eau : cercles qui s'élargissent depuis le point touché */
+  function splash(x, y){
+    if(reduce) return;
+    while(ripples.children.length > 12){ ripples.removeChild(ripples.firstChild); }
+    [['ripple soft',0],['ripple',0],['ripple',.18],['ripple',.36]].forEach(function(r){
+      var d = document.createElement('span');
+      d.className = r[0];
+      d.style.left = x + 'px'; d.style.top = y + 'px';
+      d.style.animationDelay = r[1] + 's';
+      d.addEventListener('animationend', function(){ d.remove(); });
+      ripples.appendChild(d);
+    });
+  }
+  function pointOf(e, el){
+    if(e.clientX || e.clientY) return {x:e.clientX, y:e.clientY};
+    var r = el.getBoundingClientRect();
+    return {x:r.left + r.width/2, y:r.top + r.height/2};
+  }
+  function soon(name){
+    clearTimeout(toastTimer);
+    if(!names[name]){ toast.classList.remove('show'); return; }
+    toastText.textContent = 'La page « ' + names[name] + ' » arrive bientôt';
+    toast.classList.add('show');
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2600);
+  }
+
+  /* Pages disponibles */
+  var views = {accueil: document.getElementById('accueil'), apropos: document.getElementById('apropos'), contact: document.getElementById('contact'), projets: document.getElementById('projets')};
+  function show(name, fromHash){
+    var v = views[name]; if(!v) return false;
+    Object.keys(views).forEach(function(k){ views[k].hidden = (k !== name); });
+    v.classList.remove('enter'); void v.offsetWidth; v.classList.add('enter');
+    window.scrollTo({top:0, behavior: reduce ? 'auto' : 'smooth'});
+    setActive(name);
+    document.title = ({apropos:'À propos de moi | ',contact:'Contact | ',projets:'Projets | '}[name] || '') + 'Christian Selentu | Développeur mobile et web';
+    if(!fromHash){ var h = name === 'accueil' ? '' : name; if(location.hash.replace('#','') !== h) location.hash = h; }
+    return true;
+  }
+
+  document.querySelectorAll('[data-target]').forEach(function(el){
+    el.addEventListener('click', function(e){
+      var name = el.getAttribute('data-target');
+      var p = pointOf(e, el);
+      splash(p.x, p.y);
+      if(views[name]){ clearTimeout(toastTimer); toast.classList.remove('show'); show(name); }
+      else { setActive(name); soon(name); }
+    });
+  });
+
+  /* Boutons « Bientôt en ligne » des projets.
+     Quand un projet est en ligne : mets son adresse dans data-link="https://..." */
+  document.querySelectorAll('.pbtn').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var link = a.getAttribute('data-link');
+      if(link){ a.href = link; a.target = '_blank'; a.rel = 'noopener'; return; }
+      e.preventDefault();
+      clearTimeout(toastTimer);
+      toastText.textContent = a.getAttribute('data-msg') || ('« ' + a.getAttribute('data-name') + ' » sera bientôt en ligne');
+      toast.classList.add('show');
+      toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2600);
+    });
+  });
+  window.addEventListener('hashchange', function(){
+    var n = location.hash.replace('#','') || 'accueil';
+    if(views[n]) show(n, true);
+  });
+
+  window.addEventListener('resize', function(){
+    var cur = menu.querySelector('[aria-current="true"]'); if(cur) movePill(cur);
+  });
+  if(document.fonts && document.fonts.ready){
+    document.fonts.ready.then(function(){ var c = menu.querySelector('[aria-current="true"]'); if(c) movePill(c); });
+  }
+
+  /* ================= Animations modernes ================= */
+  var root = document.documentElement;
+  root.classList.add('js');
+
+  /* 1. Écran de chargement + titre qui s'écrit */
+  var loader = document.getElementById('loader');
+  function startType(){
+    var el = document.querySelector('.type'); if(!el || reduce) return;
+    var txt = el.getAttribute('data-text'), i = 0;
+    el.textContent = ''; el.classList.add('caret');
+    (function step(){
+      el.textContent = txt.slice(0, ++i);
+      if(i < txt.length){ setTimeout(step, 75); }
+      else { setTimeout(function(){ el.classList.remove('caret'); }, 2500); }
+    })();
+  }
+  function ready(){
+    if(root.classList.contains('ready')) return;
+    root.classList.add('ready');
+    if(loader){ loader.classList.add('done'); setTimeout(function(){ loader.remove(); }, 900); }
+    setTimeout(startType, 500);
+  }
+  if(reduce){ if(loader) loader.remove(); root.classList.add('ready'); }
+  else {
+    var t0 = Date.now();
+    var go = function(){ setTimeout(ready, Math.max(0, 1500 - (Date.now() - t0))); };
+    if(document.readyState === 'complete') go(); else window.addEventListener('load', go);
+    setTimeout(ready, 3500);
+  }
+
+  /* 2. Apparition en douceur quand on défile */
+  var rvSel = '.pcard,.scard,.ccard,.goal,.quote,.facts,.about .intro,.about .txt,.skills h2,.skills .eyebrow,.lead2,.projects h1,.contact h1';
+  var rvEls = document.querySelectorAll(rvSel);
+  rvEls.forEach(function(el){
+    el.classList.add('rv');
+    el.style.transitionDelay = (Array.prototype.indexOf.call(el.parentNode.children, el) % 4) * 90 + 'ms';
+  });
+  document.querySelectorAll('.chips').forEach(function(ch){
+    ch.querySelectorAll('span').forEach(function(s, i){ s.style.setProperty('--i', i); });
+  });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(!en.isIntersecting) return;
+        var el = en.target; el.classList.add('in'); io.unobserve(el);
+        setTimeout(function(){ el.style.transitionDelay = ''; }, 1400);
+      });
+    }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+    rvEls.forEach(function(el){ io.observe(el); });
+  } else { rvEls.forEach(function(el){ el.classList.add('in'); }); }
+
+  /* 3. Barre de progression du défilement */
+  var progress = document.getElementById('progress');
+  function onScroll(){
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    progress.style.transform = 'scaleX(' + (h > 0 ? Math.min(1, window.scrollY / h) : 0) + ')';
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  window.addEventListener('resize', onScroll);
+
+  /* 4. Les lueurs suivent légèrement le doigt ou la souris */
+  var tick = false;
+  window.addEventListener('pointermove', function(e){
+    if(reduce || tick) return; tick = true;
+    requestAnimationFrame(function(){
+      bg.style.setProperty('--mx', ((e.clientX / window.innerWidth - .5) * 80).toFixed(1));
+      bg.style.setProperty('--my', ((e.clientY / window.innerHeight - .5) * 60).toFixed(1));
+      tick = false;
+    });
+  }, {passive:true});
+
+  /* 5. Effet de profondeur (3D léger) sur les cartes et la photo */
+  if(!reduce && window.matchMedia('(hover: hover)').matches){
+    document.querySelectorAll('.pcard,.scard,.ccard,.frame').forEach(function(el){
+      var max = el.classList.contains('frame') ? 4 : 6;
+      el.addEventListener('pointermove', function(e){
+        var r = el.getBoundingClientRect();
+        var x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+        el.style.transform = 'perspective(900px) rotateX(' + (-y * max).toFixed(2) + 'deg) rotateY(' + (x * max).toFixed(2) + 'deg) translateY(-4px)';
+      });
+      el.addEventListener('pointerleave', function(){ el.style.transform = ''; });
+    });
+  }
+
+  /* 6. Petites particules vertes en fond */
+  (function(){
+    var c = document.getElementById('particles'); if(!c || reduce) return;
+    var ctx = c.getContext('2d'), dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+    var W, H, ps = [], n = window.innerWidth < 700 ? 22 : 40;
+    function size(){ W = window.innerWidth; H = window.innerHeight; c.width = W * dpr; c.height = H * dpr; ctx.setTransform(dpr,0,0,dpr,0,0); }
+    function make(init){ return {x:Math.random()*W, y:init ? Math.random()*H : H + 10, r:Math.random()*1.8 + .6, v:Math.random()*.25 + .08, a:Math.random()*.45 + .15, d:Math.random()*6.28}; }
+    size(); for(var i = 0; i < n; i++) ps.push(make(true));
+    window.addEventListener('resize', size);
+    (function loop(){
+      if(!document.hidden){
+        ctx.clearRect(0, 0, W, H);
+        ps.forEach(function(p, i){
+          p.y -= p.v; p.d += .01; p.x += Math.sin(p.d) * .25;
+          if(p.y < -10){ ps[i] = p = make(false); }
+          ctx.beginPath(); ctx.fillStyle = 'rgba(182,234,43,' + p.a + ')';
+          ctx.arc(p.x, p.y, p.r, 0, 6.2832); ctx.fill();
+        });
+      }
+      requestAnimationFrame(loop);
+    })();
+  })();
+
+  var first = location.hash.replace('#','');
+  if(views[first] && first !== 'accueil') show(first, true); else setActive('accueil');
+})();
+</script>
+</body>
+</html>
